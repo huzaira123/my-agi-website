@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGI Assistant - Phase 1</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+</head>
+
+<body>
+    <div id="app">
+        <header>
+            <h1>AGI Vision Assistant</h1>
+            <div id="status">Status: Disconnected</div>
+        </header>
+
+        <main>
+            <div id="canvas-container">
+                <!-- 3D Avatar will be here -->
+            </div>
+
+            <div id="controls">
+                <div id="chat-output"></div>
+                <div id="input-area">
+                    <input type="text" id="chat-input" placeholder="Type to talk...">
+                    <button id="send-btn">Send</button>
+                    <button id="enroll-btn" title="Enroll current face">👤+</button>
+                </div>
+                <button id="start-btn">Start Session</button>
+            </div>
+
+            <video id="video" autoplay playsinline style="display:none;"></video>
+            <canvas id="video-canvas" style="display:none;"></canvas>
+        </main>
+    </div>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
